@@ -60,7 +60,7 @@ export default function Hero() {
           </a>
           <a
             href="#about"
-            className="border border-primary-foreground/20 text-primary-foreground/70 px-8 py-3.5 text-xs tracking-[0.2em] uppercase hover:border-primary-foreground/50 hover:text-primary-foreground transition-all duration-500">
+            className="border border-primary-foreground/20 px-8 py-3.5 text-xs tracking-[0.2em] uppercase hover:border-primary-foreground/50 transition-all duration-500 text-secondary-foreground">
 
             Our Approach
           </a>
