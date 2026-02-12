@@ -40,7 +40,7 @@ export default function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 1.2 }}
-          className="font-sans text-sm md:text-base text-primary-foreground/60 max-w-xl mx-auto mb-12 leading-relaxed">
+          className="font-sans text-sm md:text-base max-w-xl mx-auto mb-12 leading-relaxed text-secondary-foreground">
 
           Jenga Associates. Strategic counsel for the complexities
           of Kenyan and cross-border business.
