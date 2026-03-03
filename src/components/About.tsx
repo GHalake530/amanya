@@ -36,7 +36,7 @@ export default function About() {
               className="space-y-5"
             >
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Jenga Associates was founded on the conviction that Kenyan corporate law
+                Amanya & Company Advocates was founded on the conviction that Kenyan corporate law
                 could be practiced with global rigour and local wisdom. No puffery.
                 No heroic origin myths. Just a quiet commitment to excellence sustained
                 over 15 years of distinguished service.

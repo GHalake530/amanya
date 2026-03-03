@@ -5,7 +5,7 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
           <div>
             <p className="font-serif text-lg text-foreground mb-2">
-              Jenga <span className="text-gold">Associates</span>
+              Amanya <span className="text-gold">& Co Associates</span>
             </p>
             <p className="text-xs text-muted-foreground tracking-wide">
               Nairobi · Geneva · London
@@ -35,7 +35,7 @@ export default function Footer() {
 
         <div className="mt-10 pt-6 border-t border-border">
           <p className="text-xs text-muted-foreground/60 leading-relaxed">
-            © {new Date().getFullYear()} Jenga Associates. All rights reserved.
+            © {new Date().getFullYear()} Amanya & Company Advocates. All rights reserved.
             Attorney advertising. Prior results do not guarantee a similar outcome.
           </p>
         </div>

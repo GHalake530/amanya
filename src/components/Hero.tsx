@@ -42,7 +42,7 @@ export default function Hero() {
           transition={{ duration: 1, delay: 1.2 }}
           className="font-sans text-sm md:text-base max-w-xl mx-auto mb-12 leading-relaxed text-secondary-foreground">
 
-          Jenga Associates. Strategic counsel for the complexities
+          Amanya & Company Advocates. Strategic counsel for the complexities
           of Kenyan and cross-border business.
         </motion.p>
 

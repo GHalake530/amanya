@@ -30,7 +30,7 @@ export default function Navbar() {
       >
         <div className="max-content flex items-center justify-between h-20 px-6 md:px-12 lg:px-24">
           <a href="#" className="font-serif text-xl md:text-2xl font-semibold tracking-wide text-foreground">
-            Jenga <span className="text-gold">Associates</span>
+            Amanya & Co <span className="text-gold">Associates</span>
           </a>
 
           {/* Desktop nav */}

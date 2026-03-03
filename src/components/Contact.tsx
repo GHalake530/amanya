@@ -129,8 +129,8 @@ export default function Contact() {
             </div>
             <div>
               <p className="tracking-[0.15em] uppercase text-gold/60 mb-2">Contact</p>
-              <p>+254-712 345 678</p>
-              <p>info@jengaassociates.co.ke</p>
+              <p>+254 729 232 801</p>
+              <p>info@Amanya&coassociates.co.ke</p>
             </div>
             <div>
               <p className="tracking-[0.15em] uppercase text-gold/60 mb-2">Hours</p>
